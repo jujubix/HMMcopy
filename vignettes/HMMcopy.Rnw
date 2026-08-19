@@ -1,5 +1,5 @@
 % \VignetteIndexEntry{HMMcopy}
-% \VignetteDepends{HMMcopy, data.table}
+% \VignetteDepends{HMMcopy}
 % \VignetteKeywords{Readcount GC Mappability Correction Normalization HTS}
 % \VignettePackage{HMMcopy}
 

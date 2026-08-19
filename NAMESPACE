@@ -1,5 +1,5 @@
 useDynLib(HMMcopy, .registration = TRUE)
-import(data.table)
+importFrom("data.table", ":=", copy, data.table, set)
 export(wigsToRangedData, correctReadcount, plotBias, plotCorrection,
 	wigToRangedData, wigToArray, rangedDataToWig, rangedDataToSeg,
 	HMMsegment, plotSegments, plotParam, stateCols)

@@ -6,8 +6,9 @@ Version: 1.37.1
 Date: 2025-05-22
 Author: Daniel Lai, Gavin Ha, Sohrab Shah
 Maintainer: Andrew McPherson <mcphera1@mskcc.org>
-Import: data.table
-Depends: R (>= 2.10.0), data.table (>= 1.11.8)
+Depends: R (>= 2.10.0)
+Imports: data.table (>= 1.11.8)
+Suggests: KernSmooth
 Description: Corrects GC and mappability biases for readcounts (i.e.
         coverage) in non-overlapping windows of fixed length for single
         whole genome samples, yielding a rough estimate of copy number
